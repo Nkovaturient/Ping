@@ -154,87 +154,87 @@
   "portalStatus": {
     "upsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-07T09:59:59.781196Z",
+      "lastRun": "2026-12-08T03:05:09.261780Z",
       "count": 0
     },
     "ssc": {
       "status": "ok",
-      "lastRun": "2026-12-07T10:00:01.264822Z",
+      "lastRun": "2026-12-08T03:05:10.577181Z",
       "count": 25
     },
     "nta": {
       "status": "ok",
-      "lastRun": "2026-12-07T10:00:03.539148Z",
+      "lastRun": "2026-12-08T03:05:12.817636Z",
       "count": 24
     },
     "ibps": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-07T10:00:03.539172Z",
+      "lastRun": "2026-12-08T03:05:12.817657Z",
       "count": 0
     },
     "rrb": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:03.539178Z",
+      "lastRun": "2026-12-08T03:05:12.817662Z",
       "count": 0
     },
     "rrb_apply": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:03.539183Z",
+      "lastRun": "2026-12-08T03:05:12.817666Z",
       "count": 0
     },
     "indiapost_gds": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:03.539187Z",
+      "lastRun": "2026-12-08T03:05:12.817669Z",
       "count": 0
     },
     "rbi": {
-      "status": "ok",
-      "lastRun": "2026-12-07T10:00:06.580100Z",
-      "count": 20
+      "status": "unreachable: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/",
+      "lastRun": "2026-12-08T03:05:13.564164Z",
+      "count": 0
     },
     "sbi": {
       "status": "ok",
-      "lastRun": "2026-12-07T10:00:08.010685Z",
+      "lastRun": "2026-12-08T03:05:14.836346Z",
       "count": 15
     },
     "uppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010708Z",
+      "lastRun": "2026-12-08T03:05:14.836362Z",
       "count": 0
     },
     "upsssc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010712Z",
+      "lastRun": "2026-12-08T03:05:14.836366Z",
       "count": 0
     },
     "bpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010716Z",
+      "lastRun": "2026-12-08T03:05:14.836370Z",
       "count": 0
     },
     "mppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010719Z",
+      "lastRun": "2026-12-08T03:05:14.836373Z",
       "count": 0
     },
     "rpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010722Z",
+      "lastRun": "2026-12-08T03:05:14.836376Z",
       "count": 0
     },
     "mpsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-07T10:00:08.010727Z",
+      "lastRun": "2026-12-08T03:05:14.836380Z",
       "count": 0
     },
     "tnpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010730Z",
+      "lastRun": "2026-12-08T03:05:14.836384Z",
       "count": 0
     },
     "wbpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-07T10:00:08.010734Z",
+      "lastRun": "2026-12-08T03:05:14.836387Z",
       "count": 0
     }
   },
@@ -243,7 +243,7 @@
     "ssc": 0,
     "nta": 0,
     "ibps": 2,
-    "rbi": 0,
+    "rbi": 1,
     "sbi": 0,
     "mpsc": 2
   }
