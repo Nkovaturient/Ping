@@ -154,93 +154,93 @@
   "portalStatus": {
     "upsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-17T18:32:51.374721Z",
+      "lastRun": "2026-12-18T06:50:02.309429Z",
       "count": 0
     },
     "ssc": {
-      "status": "unreachable: HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: /api/general-website/portal/records (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x71f689a59510>, 'Connection to ssc.gov.in timed out. (connect timeout=10)'))",
-      "lastRun": "2026-12-17T18:33:31.695581Z",
+      "status": "unreachable: HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: /api/general-website/portal/records (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7f68050d9010>, 'Connection to ssc.gov.in timed out. (connect timeout=10)'))",
+      "lastRun": "2026-12-18T06:50:42.671757Z",
       "count": 0
     },
     "nta": {
       "status": "ok",
-      "lastRun": "2026-12-17T18:33:34.017167Z",
+      "lastRun": "2026-12-18T06:50:46.167776Z",
       "count": 24
     },
     "ibps": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-17T18:33:34.017205Z",
+      "lastRun": "2026-12-18T06:50:46.167804Z",
       "count": 0
     },
     "rrb": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:34.017212Z",
+      "lastRun": "2026-12-18T06:50:46.167810Z",
       "count": 0
     },
     "rrb_apply": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:34.017218Z",
+      "lastRun": "2026-12-18T06:50:46.167815Z",
       "count": 0
     },
     "indiapost_gds": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:34.017223Z",
+      "lastRun": "2026-12-18T06:50:46.167818Z",
       "count": 0
     },
     "rbi": {
       "status": "ok",
-      "lastRun": "2026-12-17T18:33:35.394405Z",
+      "lastRun": "2026-12-18T06:50:48.715184Z",
       "count": 19
     },
     "sbi": {
       "status": "ok",
-      "lastRun": "2026-12-17T18:33:36.790624Z",
+      "lastRun": "2026-12-18T06:50:50.090570Z",
       "count": 15
     },
     "uppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790648Z",
+      "lastRun": "2026-12-18T06:50:50.090587Z",
       "count": 0
     },
     "upsssc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790654Z",
+      "lastRun": "2026-12-18T06:50:50.090593Z",
       "count": 0
     },
     "bpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790658Z",
+      "lastRun": "2026-12-18T06:50:50.090597Z",
       "count": 0
     },
     "mppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790661Z",
+      "lastRun": "2026-12-18T06:50:50.090601Z",
       "count": 0
     },
     "rpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790664Z",
+      "lastRun": "2026-12-18T06:50:50.090604Z",
       "count": 0
     },
     "mpsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-17T18:33:36.790670Z",
+      "lastRun": "2026-12-18T06:50:50.090609Z",
       "count": 0
     },
     "tnpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790674Z",
+      "lastRun": "2026-12-18T06:50:50.090613Z",
       "count": 0
     },
     "wbpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-17T18:33:36.790678Z",
+      "lastRun": "2026-12-18T06:50:50.090617Z",
       "count": 0
     }
   },
   "consecutiveFailures": {
     "upsc": 2,
-    "ssc": 1,
+    "ssc": 2,
     "nta": 0,
     "ibps": 2,
     "rbi": 0,
