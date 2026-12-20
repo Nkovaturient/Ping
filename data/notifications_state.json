@@ -154,87 +154,87 @@
   "portalStatus": {
     "upsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-20T06:41:51.784839Z",
+      "lastRun": "2026-12-20T17:52:17.525059Z",
       "count": 0
     },
     "ssc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-20T06:41:51.784870Z",
+      "lastRun": "2026-12-20T17:52:17.525091Z",
       "count": 0
     },
     "nta": {
       "status": "ok",
-      "lastRun": "2026-12-20T06:41:55.580938Z",
+      "lastRun": "2026-12-20T17:52:20.994513Z",
       "count": 24
     },
     "ibps": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-20T06:41:55.580977Z",
+      "lastRun": "2026-12-20T17:52:20.994545Z",
       "count": 0
     },
     "rrb": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:55.580986Z",
+      "lastRun": "2026-12-20T17:52:20.994553Z",
       "count": 0
     },
     "rrb_apply": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:55.580992Z",
+      "lastRun": "2026-12-20T17:52:20.994559Z",
       "count": 0
     },
     "indiapost_gds": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:55.580998Z",
+      "lastRun": "2026-12-20T17:52:20.994564Z",
       "count": 0
     },
     "rbi": {
       "status": "ok",
-      "lastRun": "2026-12-20T06:41:57.095773Z",
+      "lastRun": "2026-12-20T17:52:22.488201Z",
       "count": 19
     },
     "sbi": {
       "status": "ok",
-      "lastRun": "2026-12-20T06:41:58.459369Z",
+      "lastRun": "2026-12-20T17:52:23.908295Z",
       "count": 15
     },
     "uppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459391Z",
+      "lastRun": "2026-12-20T17:52:23.908319Z",
       "count": 0
     },
     "upsssc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459398Z",
+      "lastRun": "2026-12-20T17:52:23.908326Z",
       "count": 0
     },
     "bpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459404Z",
+      "lastRun": "2026-12-20T17:52:23.908331Z",
       "count": 0
     },
     "mppsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459409Z",
+      "lastRun": "2026-12-20T17:52:23.908335Z",
       "count": 0
     },
     "rpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459414Z",
+      "lastRun": "2026-12-20T17:52:23.908339Z",
       "count": 0
     },
     "mpsc": {
       "status": "skipped_unreachable",
-      "lastRun": "2026-12-20T06:41:58.459423Z",
+      "lastRun": "2026-12-20T17:52:23.908348Z",
       "count": 0
     },
     "tnpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459429Z",
+      "lastRun": "2026-12-20T17:52:23.908353Z",
       "count": 0
     },
     "wbpsc": {
       "status": "skipped",
-      "lastRun": "2026-12-20T06:41:58.459434Z",
+      "lastRun": "2026-12-20T17:52:23.908358Z",
       "count": 0
     }
   },
