@@ -243,5 +243,14 @@
     "source": "https://sbi.bank.in/web/careers/current-openings",
     "verifiedOn": "2026-11-26",
     "autoScraped": true
+  },
+  {
+    "portal": "sbi",
+    "displayName": "APPLY ONLINE (Online Registration Extended till 30.12.2026)",
+    "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+    "deadline": "2026-12-30T23:59:00",
+    "source": "https://sbi.bank.in/web/careers/current-openings",
+    "verifiedOn": "2026-12-22",
+    "autoScraped": true
   }
 ]
