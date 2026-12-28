@@ -1,104 +1,104 @@
 {
   "upsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 2343,
+    "latency_ms": 1442,
     "up": true
   },
   "ssc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10572,
+    "latency_ms": 10272,
     "up": false
   },
   "nta": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 1733,
+    "latency_ms": 1584,
     "up": true
   },
   "ibps": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 1197,
+    "latency_ms": 1570,
     "up": true
   },
   "rrb": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10543,
+    "latency_ms": 10474,
     "up": false
   },
   "rrb_apply": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 404,
-    "latency_ms": 1177,
+    "latency_ms": 1133,
     "up": false
   },
   "indiapost_gds": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 1190,
+    "latency_ms": 1268,
     "up": true
   },
   "rbi": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 1206,
+    "latency_ms": 1162,
     "up": true
   },
   "sbi": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 404,
-    "latency_ms": 2289,
+    "latency_ms": 2300,
     "up": false
   },
   "uppsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 404,
-    "latency_ms": 1388,
+    "latency_ms": 1460,
     "up": false
   },
   "upsssc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10302,
+    "latency_ms": 10267,
     "up": false
   },
   "bpsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 1132,
+    "latency_ms": 999,
     "up": true
   },
   "mppsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10567,
+    "latency_ms": 10254,
     "up": false
   },
   "rpsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10278,
+    "latency_ms": 10265,
     "up": false
   },
   "mpsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 200,
-    "latency_ms": 804,
+    "latency_ms": 668,
     "up": true
   },
   "tnpsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10545,
+    "latency_ms": 10477,
     "up": false
   },
   "wbpsc": {
-    "timestamp_utc": "2026-12-28T10:27:50Z",
+    "timestamp_utc": "2026-12-28T21:05:11Z",
     "status_code": 0,
-    "latency_ms": 10553,
+    "latency_ms": 10459,
     "up": false
   }
 }
